@@ -1,0 +1,8 @@
+{
+  "key.category.friendx5client.main": "FriendX5 Client",
+  "key.friendx5client.zoom": "Zoom (hold)",
+  "key.friendx5client.fov_up": "FOV +5",
+  "key.friendx5client.fov_down": "FOV -5",
+  "key.friendx5client.galaxy": "Toggle galaxy sky",
+  "key.friendx5client.keystrokes": "Toggle keystrokes"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "friendx5client",
+  "version": "${version}",
+  "name": "FriendX5 Client",
+  "description": "Keystrokes, zoom, FOV up to 160, galaxy sky and block entity debug overlays.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.friendx5client.Friendx5Client"] },
+  "mixins": ["friendx5client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

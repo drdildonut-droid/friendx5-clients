@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.friendx5client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "ClientLevelMixin", "MinecraftMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
